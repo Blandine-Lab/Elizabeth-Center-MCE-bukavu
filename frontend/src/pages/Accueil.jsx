@@ -376,8 +376,9 @@ function Accueil() {
         <div className="container hero-grid">
           <div className="hero-content">
             <div className="hero-badge"><i className="fas fa-microchip"></i> <span>Médecine de précision · CE Excellence</span></div>
-            <h1>Bienvenue au Clinique Elizabeth (CE)</h1>
-            <p className="hero-desc">Bloc opératoire conventionnel – sécurité, hygiène, compétence.</p>
+            <h1>Bienvenue à la Clinique Elizabeth (CE)</h1>
+            <h2>Votre santé, notre priorité</h2>
+            <p className="hero-desc">Bloc opératoire moderne – sécurité, hygiène, compétence.</p>
             <div className="btn-group">
               <a href="#appointment" className="btn-primary">Prendre rendez-vous <i className="fas fa-calendar-check"></i></a>
               <a href="#services" className="btn-secondary">Découvrir nos expertises</a>
