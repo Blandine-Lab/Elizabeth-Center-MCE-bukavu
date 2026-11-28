@@ -12,7 +12,7 @@ function PolitiqueConfidentialite() {
         🔒 Politique de confidentialité
       </h1>
       <p style={{ color: '#4a6b80', marginBottom: '2rem', fontSize: '1.1rem', paddingLeft: '20px' }}>
-        Comment nous protégeons vos données personnelles au Medical Center Elizabeth.
+        Comment nous protégeons vos données personnelles au Clinique Elizabeth.
       </p>
 
       <div style={{ background: 'white', borderRadius: '20px', padding: '2rem', boxShadow: '0 2px 12px rgba(0,0,0,0.04)' }}>
@@ -47,7 +47,7 @@ function PolitiqueConfidentialite() {
         <h2 style={{ color: '#0b6e8f', marginTop: '1.5rem', fontSize: '1.3rem' }}>4. Partage des données</h2>
         <p style={{ color: '#2c4b62', lineHeight: '1.6' }}>
           Nous ne vendons ni ne louons vos données personnelles à des tiers. Vos données peuvent être partagées :<br />
-          – Avec les personnels médicaux et administratifs du MCE pour la gestion de vos soins<br />
+          – Avec les personnels médicaux et administratifs du CE pour la gestion de vos soins<br />
           – Avec des prestataires techniques (hébergeur, services de paiement) dans le cadre de l’exécution de nos services<br />
           – En cas d’obligation légale (autorités judiciaires, etc.)
         </p>

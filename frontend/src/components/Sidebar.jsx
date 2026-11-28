@@ -160,7 +160,7 @@ function Sidebar({ isOpen, toggleSidebar, isMobile }) {
               paddingLeft: '100%'
             }}
           >
-            ✨ Medical Center Elizabeth • M • C • E ✨ &nbsp;&nbsp;&nbsp; ✨ Medical Center Elizabeth • M • C • E ✨
+            ✨ Clinique Elizabeth • M • C • E ✨ &nbsp;&nbsp;&nbsp; ✨ Clinique Elizabeth • M • C • E ✨
           </div>
           <style>{`
             @keyframes marquee {

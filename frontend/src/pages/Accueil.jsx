@@ -375,8 +375,8 @@ function Accueil() {
         </video>
         <div className="container hero-grid">
           <div className="hero-content">
-            <div className="hero-badge"><i className="fas fa-microchip"></i> <span>Médecine de précision · MCE Excellence</span></div>
-            <h1>Bienvenue au Medical Center Elizabeth (MCE)</h1>
+            <div className="hero-badge"><i className="fas fa-microchip"></i> <span>Médecine de précision · CE Excellence</span></div>
+            <h1>Bienvenue au Clinique Elizabeth (CE)</h1>
             <p className="hero-desc">Bloc opératoire conventionnel – sécurité, hygiène, compétence.</p>
             <div className="btn-group">
               <a href="#appointment" className="btn-primary">Prendre rendez-vous <i className="fas fa-calendar-check"></i></a>
@@ -421,7 +421,7 @@ function Accueil() {
         <video autoPlay muted loop playsInline className="video-background"><source src="/videos/video1.mp4" type="video/mp4" /></video>
         <div className="overlay-dark"></div>
         <div className="container">
-          <h2 className="section-title">Soins d'excellence au MCE</h2>
+          <h2 className="section-title">Soins d'excellence au CE</h2>
           <p className="section-sub">Innovations médicales, équipements de pointe et approche personnalisée.</p>
           <div className="services-grid">
             <div className="service-card"><div className="service-icon"><i className="fas fa-robot"></i></div><h3>Blocs opératoires standards</h3><p>Da Vinci XI & nouvelles générations.</p></div>
@@ -439,7 +439,7 @@ function Accueil() {
         </video>
         <div style={{ position: 'absolute', top: 0, left: 0, width: '100%', height: '100%', backgroundColor: 'rgba(0, 0, 0, 0.55)', zIndex: 1 }}></div>
         <div className="container" style={{ position: 'relative', zIndex: 2 }}>
-          <h2 className="section-title" style={{ color: 'white', textShadow: '0 2px 8px rgba(0,0,0,0.6)' }}>Corps médical d'excellence MCE</h2>
+          <h2 className="section-title" style={{ color: 'white', textShadow: '0 2px 8px rgba(0,0,0,0.6)' }}>Corps médical d'excellence CE</h2>
           <p className="section-sub" style={{ color: 'rgba(255,255,255,0.9)', textShadow: '0 1px 4px rgba(0,0,0,0.5)' }}>Des leaders internationaux formés aux technologies de rupture.</p>
           <div className="doctors-grid">
              {doctors.filter(d => d.profession && d.profession.toLowerCase().includes('decin')).length === 0 ? (
@@ -491,7 +491,7 @@ function Accueil() {
       {/* Actualités */}
       <section style={{ padding: '3rem 0', background: '#f9fcfd' }}>
         <div className="container">
-          <h2 className="section-title" style={{ textAlign: 'left' }}>📰 Actualités & communiqués MCE</h2>
+          <h2 className="section-title" style={{ textAlign: 'left' }}>📰 Actualités & communiqués CE</h2>
           <div style={{ display: 'flex', flexWrap: 'wrap', gap: '2rem' }}>
             <div style={{ flex: 2, minWidth: '260px' }}>
               <div className="news-grid">
@@ -554,7 +554,7 @@ function Accueil() {
             🎉 Le jour de notre ouverture
           </h2>
           <p className="section-sub" style={{ color: 'rgba(255,255,255,0.95)' }}>
-            Revivez les moments forts de l'inauguration du Medical Center Elizabeth
+            Revivez les moments forts de l'inauguration du Clinique Elizabeth
           </p>
 
           {jourOuverture.length === 0 ? (
@@ -695,7 +695,7 @@ function Accueil() {
       {/* Rendez-vous */}
       <section id="appointment">
         <div className="container">
-          <h2 className="section-title">Prenez rendez-vous au MCE en un clic</h2>
+          <h2 className="section-title">Prenez rendez-vous au CE en un clic</h2>
           <div className="appointment-form">
             <form id="appointmentForm" onSubmit={handleAppointmentSubmit}>
               <div className="form-row">
@@ -854,7 +854,7 @@ function Accueil() {
           }}
         >
           <i className="fas fa-heart" style={{ fontSize: '3rem', color: '#ff9f1c', marginBottom: '1rem', display: 'inline-block' }}></i>
-          <h2 style={{ fontSize: '2.5rem', fontWeight: '800', marginBottom: '1rem' }}>Soutenez Medical Center Elizabeth</h2>
+          <h2 style={{ fontSize: '2.5rem', fontWeight: '800', marginBottom: '1rem' }}>Soutenez Clinique Elizabeth</h2>
           <p style={{ fontSize: '1.2rem', maxWidth: '700px', margin: '0 auto 2rem auto', lineHeight: '1.5' }}>
             Votre générosité nous aide à innover, à équiper nos services de technologies de pointe et à offrir des soins d'excellence à tous.
           </p>

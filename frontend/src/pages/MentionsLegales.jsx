@@ -13,13 +13,13 @@ function MentionsLegales() {
         📄 Mentions légales
       </h1>
       <p style={{ color: '#4a6b80', marginBottom: '2rem', fontSize: '1.1rem', paddingLeft: '20px' }}>
-        Informations légales et conditions d’utilisation du site Medical Center Elizabeth.
+        Informations légales et conditions d’utilisation du site Clinique Elizabeth.
       </p>
 
       <div style={{ background: 'white', borderRadius: '20px', padding: '2rem', boxShadow: '0 2px 12px rgba(0,0,0,0.04)' }}>
         <h2 style={{ color: '#0b6e8f', marginTop: '1.5rem', fontSize: '1.3rem' }}>1. Éditeur du site</h2>
         <p style={{ color: '#2c4b62', lineHeight: '1.6' }}>
-          <strong>Medical Center Elizabeth (MCE)</strong><br />
+          <strong>Clinique Elizabeth (CE)</strong><br />
           Adresse : 33 Avenue de l'Innovation, 75012 Paris, France<br />
           Téléphone : +243 992 952 038<br />
           Email : contact@medicalcenterelizabeth.fr
@@ -27,7 +27,7 @@ function MentionsLegales() {
 
         <h2 style={{ color: '#0b6e8f', marginTop: '1.5rem', fontSize: '1.3rem' }}>2. Directeur de publication</h2>
         <p style={{ color: '#2c4b62', lineHeight: '1.6' }}>
-          Dr. Jean-Luc Mertens, Directeur général du Medical Center Elizabeth.
+          Dr. Jean-Luc Mertens, Directeur général du Clinique Elizabeth.
         </p>
 
         <h2 style={{ color: '#0b6e8f', marginTop: '1.5rem', fontSize: '1.3rem' }}>3. Hébergement</h2>
@@ -39,7 +39,7 @@ function MentionsLegales() {
 
         <h2 style={{ color: '#0b6e8f', marginTop: '1.5rem', fontSize: '1.3rem' }}>4. Propriété intellectuelle</h2>
         <p style={{ color: '#2c4b62', lineHeight: '1.6' }}>
-          L’ensemble des contenus présents sur ce site (textes, images, vidéos, logos, etc.) est la propriété exclusive du Medical Center Elizabeth, sauf mention contraire. Toute reproduction, distribution ou utilisation sans autorisation préalable est interdite.
+          L’ensemble des contenus présents sur ce site (textes, images, vidéos, logos, etc.) est la propriété exclusive du Clinique Elizabeth, sauf mention contraire. Toute reproduction, distribution ou utilisation sans autorisation préalable est interdite.
         </p>
 
         <h2 style={{ color: '#0b6e8f', marginTop: '1.5rem', fontSize: '1.3rem' }}>5. Données personnelles</h2>
@@ -49,7 +49,7 @@ function MentionsLegales() {
 
         <h2 style={{ color: '#0b6e8f', marginTop: '1.5rem', fontSize: '1.3rem' }}>6. Responsabilité</h2>
         <p style={{ color: '#2c4b62', lineHeight: '1.6' }}>
-          Le Medical Center Elizabeth met tout en œuvre pour assurer l’exactitude des informations diffusées sur ce site. Toutefois, nous ne pouvons garantir l’absence d’erreurs ou d’omissions. L’utilisation des informations est sous la responsabilité de l’utilisateur.
+          Le Clinique Elizabeth met tout en œuvre pour assurer l’exactitude des informations diffusées sur ce site. Toutefois, nous ne pouvons garantir l’absence d’erreurs ou d’omissions. L’utilisation des informations est sous la responsabilité de l’utilisateur.
         </p>
 
         <h2 style={{ color: '#0b6e8f', marginTop: '1.5rem', fontSize: '1.3rem' }}>7. Cookies</h2>

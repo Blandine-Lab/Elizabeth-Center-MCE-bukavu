@@ -10,7 +10,7 @@ const Header = () => {
       <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
         <div className="logo">
           <Link to="/" style={{ color: 'white', textDecoration: 'none', fontSize: '1.5rem' }}>
-            🏥 Medical Center
+            🏥 Clinique Elizabeth
           </Link>
         </div>
 

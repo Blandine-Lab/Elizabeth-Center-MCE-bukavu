@@ -1,7 +1,7 @@
 {
   "name": "backend",
   "version": "1.0.0",
-  "description": "API Medical Center Elizabeth (MCE)",
+  "description": "API Clinique Elizabeth (CE)",
   "main": "server.js",
   "scripts": {
     "start": "node server.js",

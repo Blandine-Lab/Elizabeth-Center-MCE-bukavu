@@ -37,7 +37,7 @@ async function sendEmail({ to, subject, html, text, bcc }) {
 
   try {
     const mailOptions = {
-      from: `"Medical Center Elizabeth" <${EMAIL_FROM}>`,
+      from: `"Clinique Elizabeth" <${EMAIL_FROM}>`,
       to,
       subject,
       html,
@@ -55,11 +55,11 @@ async function sendEmail({ to, subject, html, text, bcc }) {
 }
 
 async function sendCandidateConfirmation(candidateEmail, fullName, jobTitle) {
-  const subject = `✅ Confirmation de votre candidature – Medical Center Elizabeth`;
+  const subject = `✅ Confirmation de votre candidature – Clinique Elizabeth`;
   const html = `
     <div style="font-family: Arial, sans-serif; max-width: 600px; margin: 0 auto; padding: 20px; background: #ffffff; border-radius: 10px; box-shadow: 0 2px 10px rgba(0,0,0,0.1);">
       <div style="text-align: center; padding: 20px 0; border-bottom: 3px solid #0b6e8f;">
-        <h1 style="color: #0b6e8f; margin: 0;">🏥 Medical Center Elizabeth</h1>
+        <h1 style="color: #0b6e8f; margin: 0;">🏥 Clinique Elizabeth</h1>
         <p style="color: #666; margin: 5px 0 0;">Bukavu – RDC</p>
       </div>
       <div style="padding: 30px 0;">
@@ -76,7 +76,7 @@ async function sendCandidateConfirmation(candidateEmail, fullName, jobTitle) {
         </p>
       </div>
       <div style="border-top: 1px solid #e0e0e0; padding-top: 20px; text-align: center; color: #999; font-size: 14px;">
-        <p>Medical Center Elizabeth – Bukavu, RDC</p>
+        <p>Clinique Elizabeth – Bukavu, RDC</p>
         <p style="margin: 5px 0;">📞 +243 992 952 038 &nbsp;|&nbsp; 📧 contact@medicalcenterelizabeth.org</p>
         <p style="margin: 5px 0;"><a href="https://www.medicalcenterelizabeth.org" style="color: #0b6e8f; text-decoration: none;">www.medicalcenterelizabeth.org</a></p>
       </div>
@@ -108,7 +108,7 @@ async function sendAdminAlert(fullName, email, jobTitle, cvUrl, phone, message) 
         </div>
       </div>
       <div style="border-top: 1px solid #e0e0e0; padding-top: 15px; text-align: center; color: #999; font-size: 12px;">
-        <p>Medical Center Elizabeth – Bukavu, RDC</p>
+        <p>Clinique Elizabeth – Bukavu, RDC</p>
         <p>Ce message a été envoyé automatiquement par le système de candidatures.</p>
       </div>
     </div>

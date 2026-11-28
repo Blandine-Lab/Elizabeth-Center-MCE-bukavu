@@ -104,7 +104,7 @@ function Navbar() {
     setIsMenuOpen(false);
   }, [location]);
 
-  // === Liens de navigation MCE (UNIQUES) ===
+  // === Liens de navigation CE (UNIQUES) ===
   const navItems = [
     { path: '/', label: 'Accueil', icon: 'fas fa-home' },
     { path: '/nos-specialites', label: 'Services', icon: 'fas fa-stethoscope' },
@@ -142,11 +142,11 @@ function Navbar() {
       >
         <div style={styles.navContainer}>
           <Link to="/" style={styles.logo}>
-            <img src="/logo.jpeg" alt="MCE" style={styles.logoImage} onError={(e) => { e.target.src = '/pth1.jpg'; }} />
+            <img src="/logo.jpeg" alt="CE" style={styles.logoImage} onError={(e) => { e.target.src = '/pth1.jpg'; }} />
             <span style={styles.logoText}>
-              <span style={{ color: '#2ec4b6' }}>MCE</span>
+              <span style={{ color: '#2ec4b6' }}>CE</span>
               <span style={{ fontSize: '0.7rem', fontWeight: '400', opacity: 0.9, marginLeft: '4px' }}>•</span>
-              <span style={{ fontSize: '0.75rem', fontWeight: '400', opacity: 0.85, marginLeft: '4px' }}>Medical Center</span>
+              <span style={{ fontSize: '0.75rem', fontWeight: '400', opacity: 0.85, marginLeft: '4px' }}>Clinique Elizabeth</span>
             </span>
           </Link>
 
@@ -232,8 +232,8 @@ function Navbar() {
         transform: isMenuOpen ? 'translateX(0)' : 'translateX(100%)',
       }}>
         <div style={styles.mobileMenuHeader}>
-          <img src="/logo.jpeg" alt="MCE" style={styles.mobileLogo} onError={(e) => { e.target.src = '/pth1.jpg'; }} />
-          <span style={styles.mobileLogoText}>Medical Center Elizabeth</span>
+          <img src="/logo.jpeg" alt="CE" style={styles.mobileLogo} onError={(e) => { e.target.src = '/pth1.jpg'; }} />
+          <span style={styles.mobileLogoText}>Clinique Elizabeth</span>
           <button style={styles.closeButton} onClick={() => setIsMenuOpen(false)}>
             ✕
           </button>
@@ -524,8 +524,8 @@ styleSheet.textContent = `
     }
   }
 `;
-if (!document.querySelector('#navbar-mce-styles')) {
-  styleSheet.id = 'navbar-mce-styles';
+if (!document.querySelector('#navbar-CE-styles')) {
+  styleSheet.id = 'navbar-CE-styles';
   document.head.appendChild(styleSheet);
 }
 

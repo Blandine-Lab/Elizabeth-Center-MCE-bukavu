@@ -54,7 +54,7 @@ function About() {
             <div style={{ flex: 1 }}>
               <h2 style={{ color: '#0b6e8f', marginBottom: '1rem' }}>Notre histoire</h2>
               <p style={{ marginBottom: '1rem', lineHeight: '1.6', color: '#2c4b62' }}>
-                Fondé en 2026, l'Hôpital Medical Center Elizabeth est né de la volonté de réinventer la médecine hospitalière en alliant technologies de pointe et humanité. Installé au cœur de Bukavu, notre établissement est rapidement devenu un centre de référence pour les soins de dernière génération.
+                Fondé en 2026, l'Hôpital Clinique Elizabeth est né de la volonté de réinventer la médecine hospitalière en alliant technologies de pointe et humanité. Installé au cœur de Bukavu, notre établissement est rapidement devenu un centre de référence pour les soins de dernière génération.
               </p>
               <h2 style={{ color: '#0b6e8f', marginBottom: '1rem' }}>Notre mission</h2>
               <p style={{ marginBottom: '1rem', lineHeight: '1.6', color: '#2c4b62' }}>
@@ -65,7 +65,7 @@ function About() {
               </p>
             </div>
             <div style={{ flex: 1, textAlign: 'center' }}>
-              <img src="/pht2.png" alt="Équipe Medical Center Elizabeth" style={{ maxWidth: '100%', borderRadius: '1.5rem', boxShadow: '0 20px 25px -12px rgba(0,0,0,0.08)' }} onError={(e) => { e.target.src = 'https://placehold.co/600x400/eef6fc/0b6e8f?text=Medical Center Elizabeth'; }} />
+              <img src="/pht2.png" alt="Équipe Clinique Elizabeth" style={{ maxWidth: '100%', borderRadius: '1.5rem', boxShadow: '0 20px 25px -12px rgba(0,0,0,0.08)' }} onError={(e) => { e.target.src = 'https://placehold.co/600x400/eef6fc/0b6e8f?text=Clinique Elizabeth'; }} />
             </div>
           </div>
         </section>
