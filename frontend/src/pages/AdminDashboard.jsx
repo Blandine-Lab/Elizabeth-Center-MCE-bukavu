@@ -1,4 +1,4 @@
-﻿import { getImageUrl } from '../utils/media';
+import { getImageUrl } from '../utils/media';
 /* eslint-disable */
 // src/pages/AdminDashboard.jsx
 import React, { useState, useEffect } from "react";
@@ -1436,7 +1436,7 @@ function AdminDashboard() {
     
     // ========== RENDU JSX ==========
     return React.createElement("div", { style: { maxWidth: "1400px", margin: "auto", background: "white", borderRadius: "24px", padding: "20px", boxShadow: "0 8px 20px rgba(0,0,0,0.05)" } },
-        React.createElement("h1", { style: { color: "#0b6e8f", borderLeft: "5px solid #2ec4b6", paddingLeft: "20px", marginTop: 0 } }, "ðŸ“‹ Administration Medical Center Elizabeth"),
+        React.createElement("h1", { style: { color: "#0b6e8f", borderLeft: "5px solid #2ec4b6", paddingLeft: "20px", marginTop: 0 } }, "ðŸ“‹ Administration Clinique Elizabeth"),
         successMsg && React.createElement("div", { style: { background: "#28a745", color: "white", padding: "10px", borderRadius: "5px", marginBottom: "20px" } }, successMsg),
         React.createElement("div", { style: { display: "flex", gap: "10px", marginBottom: "20px", borderBottom: "1px solid #ddd", flexWrap: "wrap" } }, tabs.map(tab => 
             React.createElement("div", { key: tab.id, onClick: () => setActiveTab(tab.id), style: { padding: "10px 20px", cursor: "pointer", background: activeTab === tab.id ? "#0b6e8f" : "#e9ecef", color: activeTab === tab.id ? "white" : "#666", borderRadius: "8px 8px 0 0" } }, tab.label)
@@ -2172,7 +2172,7 @@ function AdminDashboard() {
                 React.createElement("h3", null, "Bloc : Recherches frÃ©quentes"),
                 React.createElement("textarea", { name: "liens_recherches", defaultValue: footerContent.liens_recherches || "", rows: "6", style: { width: "100%", marginBottom: "8px", padding: "8px" } }),
                 
-                React.createElement("h3", null, "DerniÃ¨res technologies MCE (une par ligne)"),
+                React.createElement("h3", null, "DerniÃ¨res technologies CE (une par ligne)"),
                 React.createElement("textarea", { name: "technologies", defaultValue: footerContent.technologies || "", rows: "4", style: { width: "100%", marginBottom: "8px", padding: "8px" } }),
                 
                 React.createElement("h3", null, "RÃ©seaux sociaux (icÃ´nes Font Awesome sÃ©parÃ©es par des virgules)"),
@@ -2602,7 +2602,7 @@ function AdminDashboard() {
         activeTab === "jour-ouverture" && React.createElement("div", null,
             React.createElement("h2", null, "ðŸŽ‰ Jour d'ouverture de l'hÃ´pital"),
             React.createElement("p", { style: { color: "#6c757d" } },
-                "Ajoutez des photos et vidÃ©os de l'inauguration du MCE. Ils s'afficheront automatiquement sur la page d'accueil."
+                "Ajoutez des photos et vidéos de l'inauguration du CE. Ils s'afficheront automatiquement sur la page d'accueil."
             ),
 
             // FORMULAIRE

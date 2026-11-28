@@ -107,7 +107,7 @@ export default function FloatingChat() {
         id: Date.now() + 1,
         type: 'system',
         text: autoReplyText,
-        sender: 'MCE Assistant'
+        sender: 'CE Assistant'
       };
       setConversation(prev => [...prev, autoReply]);
     } catch (error) {
@@ -221,7 +221,7 @@ export default function FloatingChat() {
                 fontSize: '0.85rem'
               }}>
                 {msg.type === 'user' && <strong>{msg.sender}</strong>}
-                {msg.type === 'system' && <em style={{ fontSize: '0.75rem' }}>🤖 Assistant MCE</em>}
+                {msg.type === 'system' && <em style={{ fontSize: '0.75rem' }}>🤖 Assistant CE</em>}
                 <p style={{ margin: '4px 0 0 0' }}>{msg.text}</p>
               </div>
             ))}

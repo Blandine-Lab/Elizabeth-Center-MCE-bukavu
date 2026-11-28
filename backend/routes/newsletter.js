@@ -38,7 +38,7 @@ async function sendEmailBrevo({ to, subject, html, text, bcc }) {
   }
 
   const sendSmtpEmail = new SibApiV3Sdk.SendSmtpEmail();
-  sendSmtpEmail.sender = { email: emailFrom, name: 'Medical Center Elizabeth' };
+  sendSmtpEmail.sender = { email: emailFrom, name: 'Clinique Elizabeth' };
   sendSmtpEmail.to = [{ email: to || adminEmail }];
   sendSmtpEmail.subject = subject;
   sendSmtpEmail.htmlContent = html;

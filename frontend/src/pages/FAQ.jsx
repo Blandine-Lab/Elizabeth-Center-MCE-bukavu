@@ -15,7 +15,7 @@ function FAQ() {
     },
     {
       question: '🕒 Quels sont les horaires d’ouverture de l’hôpital ?',
-      answer: 'Le Medical Center Elizabeth est ouvert 24h/24, 7j/7 pour les urgences. Les consultations programmées ont lieu du lundi au vendredi de 8h à 19h, et le samedi de 8h à 13h. Les horaires des services spécialisés peuvent varier, n’hésitez pas à nous contacter pour plus d’informations.'
+      answer: 'Le Clinique Elizabeth est ouvert 24h/24, 7j/7 pour les urgences. Les consultations programmées ont lieu du lundi au vendredi de 8h à 19h, et le samedi de 8h à 13h. Les horaires des services spécialisés peuvent varier, n’hésitez pas à nous contacter pour plus d’informations.'
     },
     {
       question: '🏥 Quels sont les modes de paiement acceptés ?',
@@ -30,7 +30,7 @@ function FAQ() {
       answer: 'Les résultats d’examens sont disponibles dans votre espace patient sécurisé. Vous pouvez également les recevoir par email sur demande. Pour les résultats urgents, notre équipe vous contactera directement par téléphone.'
     },
     {
-      question: '🩺 Le MCE propose-t-il des consultations à distance ?',
+      question: '🩺 Le CE propose-t-il des consultations à distance ?',
       answer: 'Oui, nous proposons des téléconsultations via notre plateforme sécurisée. Vous pouvez prendre un rendez-vous en téléconsultation directement depuis votre espace patient. Vous recevrez un lien de connexion par email avant la consultation.'
     },
     {
@@ -38,7 +38,7 @@ function FAQ() {
       answer: 'Rendez-vous sur la page "Nous soutenir" (lien dans le footer ou dans la navbar). Vous y trouverez un formulaire de don sécurisé. Votre générosité contribue à l’achat d’équipements médicaux de pointe et au développement de nos services.'
     },
     {
-      question: '🏥 Quelles sont les spécialités médicales disponibles au MCE ?',
+      question: '🏥 Quelles sont les spécialités médicales disponibles au CE ?',
       answer: 'Nous proposons plus de 15 spécialités, dont la cardiologie, la neurologie, la pédiatrie, l’orthopédie, la gynécologie, l’ophtalmologie, la pneumologie, la médecine générale, et bien d’autres. Consultez notre page "Nos spécialités" pour une liste complète.'
     },
     {

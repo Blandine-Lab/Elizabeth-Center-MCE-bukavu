@@ -28,12 +28,12 @@ async function sendInvitationEmails(emails, title, date, start_time, end_time, l
     <p>Heure : ${start_time} - ${end_time}</p>
     <p>Lien de visioconférence : <a href="${link}">${link}</a></p>
     <p>Cliquez sur le lien pour rejoindre la réunion.</p>
-    <p>Medical Center Elizabeth</p>
+    <p>Clinique Elizabeth</p>
   `;
   for (const email of emails) {
     try {
       const sendSmtpEmail = new SibApiV3Sdk.SendSmtpEmail();
-      sendSmtpEmail.sender = { email: emailFrom, name: 'Medical Center Elizabeth' };
+      sendSmtpEmail.sender = { email: emailFrom, name: 'Clinique Elizabeth' };
       sendSmtpEmail.to = [{ email }];
       sendSmtpEmail.subject = subject;
       sendSmtpEmail.htmlContent = html;
@@ -242,7 +242,7 @@ router.post('/book', async (req, res) => {
     // Génération du lien Jitsi (pour réunion à distance)
     let meeting_link = null;
     if (is_remote) {
-      const roomName = `mce-${Date.now()}-${Math.random().toString(36).substring(2, 6)}`;
+      const roomName = `CE-${Date.now()}-${Math.random().toString(36).substring(2, 6)}`;
       meeting_link = `https://meet.jit.si/${roomName}`;
     }
 

@@ -32,7 +32,7 @@ async function sendEmailBrevo({ to, subject, html, text }) {
 
   // ✅ On utilise l'objet directement, plus besoin de SendSmtpEmail
   const emailData = {
-    sender: { email: emailFrom, name: 'Medical Center Elizabeth' },
+    sender: { email: emailFrom, name: 'Clinique Elizabeth' },
     to: [{ email: to }],
     subject: subject,
     htmlContent: html,
@@ -65,11 +65,11 @@ async function sendEmailBrevo({ to, subject, html, text }) {
 async function sendCandidateConfirmation(candidateEmail, fullName, jobTitle) {
   console.log(`📧 Envoi confirmation à ${candidateEmail}...`);
 
-  const subject = `✅ Confirmation de votre candidature – Medical Center Elizabeth`;
+  const subject = `✅ Confirmation de votre candidature – Clinique Elizabeth`;
   const html = `
     <div style="font-family: Arial, sans-serif; max-width: 600px; margin: 0 auto; padding: 20px; background: #f9f9f9; border-radius: 8px;">
       <div style="background: #0a4b7a; padding: 20px; text-align: center; border-radius: 8px 8px 0 0;">
-        <h1 style="color: #fff; margin: 0;">Medical Center Elizabeth</h1>
+        <h1 style="color: #fff; margin: 0;">Clinique Elizabeth</h1>
       </div>
       <div style="background: #fff; padding: 30px; border-radius: 0 0 8px 8px; box-shadow: 0 2px 4px rgba(0,0,0,0.1);">
         <h2 style="color: #0a4b7a;">Bonjour ${fullName || 'Candidat'},</h2>
@@ -106,7 +106,7 @@ async function sendCandidateConfirmation(candidateEmail, fullName, jobTitle) {
         </div>
 
         <div style="margin-top: 30px; padding-top: 20px; border-top: 1px solid #eee;">
-          <p style="font-size: 14px; color: #777;">Bien cordialement,<br><strong>Medical Center Elizabeth</strong></p>
+          <p style="font-size: 14px; color: #777;">Bien cordialement,<br><strong>Clinique Elizabeth</strong></p>
         </div>
       </div>
     </div>

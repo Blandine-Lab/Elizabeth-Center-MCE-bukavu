@@ -64,7 +64,7 @@ function Footer() {
             <li><Link to="/checkup-center">Check-up Center</Link></li>
             <li><Link to="/#appointment">Prendre rendez-vous</Link></li>
             <li><Link to="/info-patients">Info patients & visiteurs</Link></li>
-            <li><Link to="/about">À propos du MCE</Link></li>
+            <li><Link to="/about">À propos du CE</Link></li>
           </ul>
         </div>
 
@@ -88,7 +88,7 @@ function Footer() {
             <li><Link to="/jobs">Offres d'emploi</Link></li>
             <li><Link to="/espace-medecin">Espace Médecin</Link></li>
             <li><Link to="/jobs#candidature">Postuler en ligne</Link></li>
-            <li><Link to="/about#team">Équipe MCE</Link></li>
+            <li><Link to="/about#team">Équipe CE</Link></li>
             <li><Link to="/support#benefices">Devenir bénévole</Link></li>
           </ul>
         </div>
@@ -178,7 +178,7 @@ function Footer() {
           <span>📱 MTN</span>
         </div>
         <div style={styles.copyright}>
-          {escapeHtml(footer.copyright || '© 2026 Medical Center Elizabeth — Soins d\'excellence, éthique et innovations médicales.')}
+          {escapeHtml(footer.copyright || '© 2026 Clinique Elizabeth — Soins d\'excellence, éthique et innovations médicales.')}
         </div>
       </div>
     </footer>
@@ -317,8 +317,8 @@ styleSheet.textContent = `
     color: rgba(30,42,58,0.8);
   }
 `;
-if (!document.querySelector('#footer-mce-styles')) {
-  styleSheet.id = 'footer-mce-styles';
+if (!document.querySelector('#footer-CE-styles')) {
+  styleSheet.id = 'footer-CE-styles';
   document.head.appendChild(styleSheet);
 }
 

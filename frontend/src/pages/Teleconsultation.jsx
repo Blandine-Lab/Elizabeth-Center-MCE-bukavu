@@ -37,7 +37,7 @@ function Teleconsultation() {
   };
 
   // Nom du salon Jitsi basé sur l'ID du rendez-vous
-  const roomName = `MCE-Teleconsult-${rdvId}`;
+  const roomName = `CE-Teleconsult-${rdvId}`;
   const baseUrl = `https://meet.jit.si/${roomName}?config.prejoinPageEnabled=false`;
 
   // Construction de l'URL avec le paramètre vidéo

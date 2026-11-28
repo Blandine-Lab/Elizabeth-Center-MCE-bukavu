@@ -155,7 +155,7 @@ function Jobs() {
         <div style={styles.overlay}></div>
         <div style={styles.header}>
           <h1 style={styles.title}>
-            💼 Rejoignez l’excellence du <span style={{ color: '#2ec4b6' }}>Medical Center Elizabeth</span>
+            💼 Rejoignez l’excellence du <span style={{ color: '#2ec4b6' }}>Clinique Elizabeth</span>
           </h1>
           <p style={styles.subtitle}>
             Des métiers qui ont du sens, <span style={{ color: '#e63946' }}>des équipes à la pointe</span>, un cadre d’exception.

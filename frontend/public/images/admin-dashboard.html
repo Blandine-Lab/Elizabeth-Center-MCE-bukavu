@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Administration - Medical Center Elizabeth</title>
+    <title>Administration - Clinique Elizabeth</title>
     <!-- Police locale sans Google Fonts -->
     <style>
         * { margin: 0; padding: 0; box-sizing: border-box; }
@@ -40,7 +40,7 @@
 </head>
 <body>
 <div class="admin-header">
-    <h2><i class="fas fa-user-shield"></i> Panneau d'administration - MCE</h2>
+    <h2><i class="fas fa-user-shield"></i> Panneau d'administration - CE</h2>
     <div>
         <span id="adminName" style="margin-right: 1rem;"></span>
         <button class="btn-logout" onclick="logout()"><i class="fas fa-sign-out-alt"></i> Déconnexion</button>
@@ -140,7 +140,7 @@
             ],
             jobs: [],
             siteContent: {
-                hero_title: "Bienvenue au Medical Center Elizabeth (MCE)",
+                hero_title: "Bienvenue au Clinique Elizabeth (CE)",
                 hero_subtitle: "Soins d'excellence",
                 hero_desc: "Blocs opératoires robotisés, diagnostic augmenté par intelligence artificielle...",
                 stat1_number: "98%", stat1_label: "Satisfaction patient",
@@ -699,7 +699,7 @@
         if (!db.jobs) { db.jobs = []; needSave = true; }
         if (!db.siteContent) {
             db.siteContent = {
-                hero_title: "Bienvenue au Medical Center Elizabeth (MCE)",
+                hero_title: "Bienvenue au Clinique Elizabeth (CE)",
                 hero_subtitle: "Soins d'excellence",
                 hero_desc: "Blocs opératoires robotisés...",
                 stat1_number: "98%", stat1_label: "Satisfaction patient",
