@@ -348,7 +348,7 @@ function Accueil() {
           <Link to="/support"><i className="fas fa-heart"></i> Je fais un don</Link>
           <Link to="/trouver-professionnel"><i className="fas fa-stethoscope"></i> Trouver un médecin</Link>
         </div>
-        <div style={{ fontSize: '0.75rem' }}><i className="fas fa-phone-alt"></i> Urgences 24h/24 – 7j/7 : +243 992 952 038</div>
+        <div style={{ fontSize: '0.75rem' }}><i className="fas fa-phone-alt"></i> Urgences 24h/24 – 7j/7 : +243 964 959 342</div>
       </div>
 
       <Navbar />
